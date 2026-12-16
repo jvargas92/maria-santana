@@ -1972,17 +1972,17 @@
         },
         {
             "name": "drupal/ai",
-            "version": "1.5.3",
+            "version": "1.5.4",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/ai.git",
-                "reference": "1.5.3"
+                "reference": "1.5.4"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/ai-1.5.3.zip",
-                "reference": "1.5.3",
-                "shasum": "aa97498ca57273483491dc418de99037236ea8cf"
+                "url": "https://ftp.drupal.org/files/projects/ai-1.5.4.zip",
+                "reference": "1.5.4",
+                "shasum": "3a13e3cef32a7ad3eef53caae9ad1e8ddedebeb1"
             },
             "require": {
                 "drupal/ai_content_suggestions": "^1.5",
@@ -1996,6 +1996,9 @@
                 "league/html-to-markdown": "^5.2.3",
                 "openai-php/client": ">=v0.10.1",
                 "yethee/tiktoken": "^0.5.1"
+            },
+            "conflict": {
+                "drupal/tool": "<1.0.0-beta9"
             },
             "require-dev": {
                 "allanpichardo/mysql-vector": "^2.0",
@@ -2022,8 +2025,8 @@
             "type": "drupal-module",
             "extra": {
                 "drupal": {
-                    "version": "1.5.3",
-                    "datestamp": "1795101176",
+                    "version": "1.5.4",
+                    "datestamp": "1797434719",
                     "security-coverage": {
                         "status": "covered",
                         "message": "Covered by Drupal's security advisory policy"
@@ -2129,7 +2132,7 @@
             "support": {
                 "source": "https://git.drupalcode.org/project/ai"
             },
-            "published-time": "2026-11-19T15:12:35+00:00"
+            "published-time": "2026-12-16T15:21:57+00:00"
         },
         {
             "name": "drupal/ai_agents",
