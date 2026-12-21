@@ -4682,17 +4682,17 @@
         },
         {
             "name": "drupal/drupal_cms_helper",
-            "version": "2.3.1",
+            "version": "2.3.2",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/drupal_cms_helper.git",
-                "reference": "2.3.1"
+                "reference": "2.3.2"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/drupal_cms_helper-2.3.1.zip",
-                "reference": "2.3.1",
-                "shasum": "87f69ec34ebd554f85575bd38ce9e7779b7b6c5c"
+                "url": "https://ftp.drupal.org/files/projects/drupal_cms_helper-2.3.2.zip",
+                "reference": "2.3.2",
+                "shasum": "9774837058ff452c53cfe37b98f815bacdf3b84f"
             },
             "require": {
                 "devium/toml": "^1.1",
@@ -4709,8 +4709,8 @@
             "type": "drupal-module",
             "extra": {
                 "drupal": {
-                    "version": "2.3.1",
-                    "datestamp": "1797342004",
+                    "version": "2.3.2",
+                    "datestamp": "1797865976",
                     "security-coverage": {
                         "status": "covered",
                         "message": "Covered by Drupal's security advisory policy"
@@ -4728,27 +4728,27 @@
                 }
             ],
             "description": "Provides functionality for Drupal CMS that is not yet in Drupal core or dependencies.",
-            "homepage": "https://www.drupal.org/project/drupal_cms_helper",
+            "homepage": "https://classic.drupal.org/project/drupal_cms_helper",
             "keywords": [
                 "Actively maintained"
             ],
             "support": {
                 "source": "https://git.drupalcode.org/project/drupal_cms_helper"
             },
-            "published-time": "2026-12-15T13:39:42+00:00"
+            "published-time": "2026-12-21T15:11:03+00:00"
         },
         {
             "name": "drupal/drupal_cms_installer",
-            "version": "2.3.1",
+            "version": "2.3.2",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/drupal_cms_installer.git",
-                "reference": "c61124d70e67a4ebdca69365ce360e28cb61d840"
+                "reference": "57bf94a67cacf836a14945a789dcabdd141845c4"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://git.drupalcode.org/api/v4/projects/project%2Fdrupal_cms_installer/repository/archive.zip?sha=c61124d70e67a4ebdca69365ce360e28cb61d840",
-                "reference": "c61124d70e67a4ebdca69365ce360e28cb61d840",
+                "url": "https://git.drupalcode.org/api/v4/projects/project%2Fdrupal_cms_installer/repository/archive.zip?sha=57bf94a67cacf836a14945a789dcabdd141845c4",
+                "reference": "57bf94a67cacf836a14945a789dcabdd141845c4",
                 "shasum": ""
             },
             "require": {
@@ -4763,10 +4763,10 @@
             ],
             "description": "Provides install-time tweaks for Drupal CMS. Not to be used in production.",
             "support": {
-                "source": "https://git.drupalcode.org/project/drupal_cms_installer/-/tree/2.3.1"
+                "source": "https://git.drupalcode.org/project/drupal_cms_installer/-/tree/2.3.2"
             },
-            "time": "2026-12-15T08:18:59+00:00",
-            "published-time": "2026-12-15T13:40:48+00:00"
+            "time": "2026-12-21T09:43:50+00:00",
+            "published-time": "2026-12-21T15:12:11+00:00"
         },
         {
             "name": "drupal/drupical",
