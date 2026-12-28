@@ -146,7 +146,6 @@ module:
   workflows: 0
   yoast_seo: 0
   pathauto: 1
-  selective_better_exposed_filters: 1
   views: 10
 theme:
   canvas_stark: 0
