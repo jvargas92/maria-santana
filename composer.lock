@@ -8883,7 +8883,7 @@
                 }
             ],
             "description": "Provides stage_file_proxy module.",
-            "homepage": "https://www.drupal.org/project/stage_file_proxy",
+            "homepage": "https://classic.drupal.org/project/stage_file_proxy",
             "keywords": [
                 "Actively maintained",
                 "Developer tools"
@@ -11547,16 +11547,16 @@
         },
         {
             "name": "league/html-to-markdown",
-            "version": "5.3.0",
+            "version": "5.3.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/thephpleague/html-to-markdown.git",
-                "reference": "b5b40a60c95594cd35b2072ffc906c37d273d2df"
+                "reference": "22ffdd8ee54a79fd2451a34179ffe4f89716321e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/thephpleague/html-to-markdown/zipball/b5b40a60c95594cd35b2072ffc906c37d273d2df",
-                "reference": "b5b40a60c95594cd35b2072ffc906c37d273d2df",
+                "url": "https://api.github.com/repos/thephpleague/html-to-markdown/zipball/22ffdd8ee54a79fd2451a34179ffe4f89716321e",
+                "reference": "22ffdd8ee54a79fd2451a34179ffe4f89716321e",
                 "shasum": ""
             },
             "require": {
@@ -11613,7 +11613,7 @@
             ],
             "support": {
                 "issues": "https://github.com/thephpleague/html-to-markdown/issues",
-                "source": "https://github.com/thephpleague/html-to-markdown/tree/5.3.0"
+                "source": "https://github.com/thephpleague/html-to-markdown/tree/5.3.1"
             },
             "funding": [
                 {
@@ -11629,8 +11629,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-12-30T20:27:57+00:00",
-            "published-time": "2026-12-30T20:37:23+00:00"
+            "time": "2026-12-31T13:25:13+00:00",
+            "published-time": "2026-12-31T13:32:52+00:00"
         },
         {
             "name": "marc-mabe/php-enum",
@@ -12173,38 +12173,39 @@
         },
         {
             "name": "openai-php/client",
-            "version": "v0.22.0",
+            "version": "v1.0.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/openai-php/client.git",
-                "reference": "23e1da353c02a39be03980ae968fba802cf70555"
+                "reference": "dcc909ef27ffa46392be6cce93ac1d01a66e98b2"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/openai-php/client/zipball/23e1da353c02a39be03980ae968fba802cf70555",
-                "reference": "23e1da353c02a39be03980ae968fba802cf70555",
+                "url": "https://api.github.com/repos/openai-php/client/zipball/dcc909ef27ffa46392be6cce93ac1d01a66e98b2",
+                "reference": "dcc909ef27ffa46392be6cce93ac1d01a66e98b2",
                 "shasum": ""
             },
             "require": {
                 "php": "^8.2.0",
                 "php-http/discovery": "^1.20.0",
                 "php-http/multipart-stream-builder": "^1.4.2",
+                "psr/event-dispatcher": "^1.0.0",
                 "psr/http-client": "^1.0.3",
                 "psr/http-client-implementation": "^1.0.1",
                 "psr/http-factory-implementation": "*",
                 "psr/http-message": "^1.1.0|^2.0.0"
             },
             "require-dev": {
-                "guzzlehttp/guzzle": "^7.10.0",
-                "guzzlehttp/psr7": "^2.8.0",
-                "laravel/pint": "^1.25.1",
-                "mockery/mockery": "^1.6.12",
-                "nunomaduro/collision": "^8.8.3",
-                "pestphp/pest": "^3.8.2|^4.1.4",
-                "pestphp/pest-plugin-arch": "^3.1.1|^4.0.0",
-                "pestphp/pest-plugin-type-coverage": "^3.5.1|^4.0.0",
-                "phpstan/phpstan": "^1.12.32",
-                "symfony/var-dumper": "^7.3.5"
+                "guzzlehttp/guzzle": "^7.10.0|^8.7.0",
+                "guzzlehttp/psr7": "^2.8.0|^3.6.1",
+                "laravel/pint": "^1.32.2",
+                "mockery/mockery": "^1.6.15",
+                "nunomaduro/collision": "^8.9.6",
+                "pestphp/pest": "^3.8.7|^4.7.8|^5.4.0",
+                "pestphp/pest-plugin-arch": "^3.1.1|^4.0.2|^5.0.0",
+                "pestphp/pest-plugin-type-coverage": "^3.6.1|^4.0.6|^5.1.2",
+                "phpstan/phpstan": "^2.4.0",
+                "symfony/var-dumper": "^7.4.15|^8.2.1"
             },
             "type": "library",
             "autoload": {
@@ -12244,7 +12245,7 @@
             ],
             "support": {
                 "issues": "https://github.com/openai-php/client/issues",
-                "source": "https://github.com/openai-php/client/tree/v0.22.0"
+                "source": "https://github.com/openai-php/client/tree/v1.0.0"
             },
             "funding": [
                 {
@@ -12260,8 +12261,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-10-31T15:12:58+00:00",
-            "published-time": "2026-10-31T15:13:27+00:00"
+            "time": "2026-12-31T22:12:45+00:00",
+            "published-time": "2026-12-31T22:13:14+00:00"
         },
         {
             "name": "paragonie/sodium_compat",
